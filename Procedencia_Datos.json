@@ -1,0 +1,85 @@
+{
+  "fecha_descarga": "2026-12-13",
+  "fecha_version_final": "2026-12-14",
+  "consultas": [
+    {
+      "fuente": "PSCP",
+      "url": "https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json?%24where=lower%28tipus_contracte%29+like+%27%25obr%25%27+and+%28lower%28denominacio%29+like+%27%25habitatg%25%27+or+lower%28denominacio%29+like+%27%25viviend%25%27+or+lower%28objecte_contracte%29+like+%27%25habitatg%25%27+or+lower%28objecte_contracte%29+like+%27%25viviend%25%27%29&%24limit=30000",
+      "registros": 1454
+    },
+    {
+      "fuente": "PSCP",
+      "url": "https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json?%24where=lower%28tipus_contracte%29+like+%27%25obr%25%27+and+%28lower%28denominacio%29+like+%27%25hpo%25%27+or+lower%28objecte_contracte%29+like+%27%25hpo%25%27+or+lower%28denominacio%29+like+%27%25edifici%25%27+or+lower%28objecte_contracte%29+like+%27%25edifici%25%27%29&%24limit=30000&%24order=id_intern",
+      "registros": 7157
+    },
+    {
+      "fuente": "Euskadi",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?orderType=ASC&itemsOfPage=50&orderBy=firstPublicationDate&contracting-authority-id=287&lang=SPANISH&contract-type-id=1&currentPage=1",
+      "registros": 7
+    },
+    {
+      "fuente": "Euskadi",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?orderType=ASC&itemsOfPage=50&orderBy=firstPublicationDate&contracting-authority-id=358&lang=SPANISH&contract-type-id=1&currentPage=1",
+      "registros": 18
+    },
+    {
+      "fuente": "Euskadi",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?orderType=ASC&itemsOfPage=50&orderBy=firstPublicationDate&contracting-authority-id=380&lang=SPANISH&contract-type-id=1&currentPage=1",
+      "registros": 32
+    },
+    {
+      "fuente": "Euskadi",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?orderType=ASC&itemsOfPage=50&orderBy=firstPublicationDate&contracting-authority-id=42&lang=SPANISH&contract-type-id=1&currentPage=1",
+      "registros": 50
+    },
+    {
+      "fuente": "Euskadi",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?orderType=ASC&itemsOfPage=50&orderBy=firstPublicationDate&contracting-authority-id=42&lang=SPANISH&contract-type-id=1&currentPage=2",
+      "registros": 50
+    },
+    {
+      "fuente": "Euskadi",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?orderType=ASC&itemsOfPage=50&orderBy=firstPublicationDate&contracting-authority-id=42&lang=SPANISH&contract-type-id=1&currentPage=3",
+      "registros": 50
+    },
+    {
+      "fuente": "Euskadi",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?orderType=ASC&itemsOfPage=50&orderBy=firstPublicationDate&contracting-authority-id=42&lang=SPANISH&contract-type-id=1&currentPage=4",
+      "registros": 50
+    },
+    {
+      "fuente": "Euskadi",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?orderType=ASC&itemsOfPage=50&orderBy=firstPublicationDate&contracting-authority-id=42&lang=SPANISH&contract-type-id=1&currentPage=5",
+      "registros": 27
+    },
+    {
+      "fuente": "Euskadi",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?orderType=ASC&itemsOfPage=50&orderBy=firstPublicationDate&contracting-authority-id=82&lang=SPANISH&contract-type-id=1&currentPage=1",
+      "registros": 12
+    }
+  ],
+  "registros_unicos_PSCP": 8105,
+  "registros_Euskadi": 296,
+  "organismos_Euskadi": [
+    42,
+    82,
+    287,
+    358,
+    380
+  ],
+  "catalogos": [
+    "https://analisi.transparenciacatalunya.cat/Economia/Contractaci-p-blica-a-Catalunya-publicacions-a-la-/ybgg-dgi6/about_data",
+    "https://opendata.euskadi.eus/webopd00-apicontract/es/?api=procurements"
+  ],
+  "definiciones_objetivo": {
+    "PSCP": "pressupost_licitacio_sense_1: presupuesto de licitación del expediente completo sin IVA.",
+    "Euskadi": "budgetWithoutVAT: Budget without VAT, API oficial de anuncios, no importes de adjudicación."
+  },
+  "unidad": "Expediente de licitación residencial completo. Puede incluir varios edificios o promociones y urbanización asociada. No se crean observaciones por lote con presupuestos globales repetidos.",
+  "tipo_evaluacion": "Estudio retrospectivo de instantáneas actuales, con parte de los casos catalanes ya analizados en un prototipo. No es un ensayo prospectivo ni un test íntegramente ciego respecto al prototipo.",
+  "licencias": [
+    "https://administraciodigital.gencat.cat/ca/dades/dades-obertes/informacio-practica/llicencies/",
+    "https://opendata.euskadi.eus/general/-/informacion-legal-opendata/"
+  ],
+  "sha256_fuente_normalizada": "baa130e2f3c1f0b53d1701dc8262cf926e252fb12ba12f3948b4c1660b9cdc15"
+}

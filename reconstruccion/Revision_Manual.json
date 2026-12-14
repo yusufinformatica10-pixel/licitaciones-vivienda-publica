@@ -1,0 +1,404 @@
+{
+  "C_2f11bb81-34d1-4fdc-ab68-94cbe14da636": {
+    "actuaciones": [
+      "C_cardona_cal_muntada"
+    ]
+  },
+  "C_8b1127e3-5cdb-44ca-b12f-9f4223cac7ba": {
+    "actuaciones": [
+      "C_cardona_cal_muntada"
+    ]
+  },
+  "C_9da3c2dd-5f32-4de9-b8bc-b106794f8045": {
+    "actuaciones": [
+      "C_franqueses_canoves31"
+    ]
+  },
+  "C_c7399fd3-afc1-4c35-b4e4-d142b4717cdc": {
+    "actuaciones": [
+      "C_franqueses_canoves31"
+    ]
+  },
+  "C_80956cad-e1bf-41f4-b941-c0f8e0edfa3a": {
+    "n_viviendas": 16,
+    "exclusion": "Obra parcial: el pliego 302490462, páginas 1-2, excluye movimiento de tierras y cimentación.",
+    "nota": "16 viviendas confirmadas en pliego 302490462, página 1."
+  },
+  "C_175fe4fa-6218-970e-a4d0-afac399e500b": {
+    "actuaciones": [
+      "C_barcelona_montserrat83"
+    ]
+  },
+  "C_6a324203-6c3f-f615-febf-bfb3f8462753": {
+    "actuaciones": [
+      "C_montmelo_poeta_maragall"
+    ]
+  },
+  "C_3f860e77-ca03-296c-eda1-ef8fb9a7eb96": {
+    "actuaciones": [
+      "C_montmelo_poeta_maragall"
+    ]
+  },
+  "C_06e0043e-c3c3-4c51-9a9a-748eac0fc830": {
+    "exclusion": "Centro de día con seis viviendas; alcance principal mixto no comparable a una promoción residencial."
+  },
+  "C_c6b09829-3ed0-4dba-9b0a-4ca90b07bd1b": {
+    "n_viviendas": 20,
+    "actuaciones": [
+      "C_gironella_les_eres"
+    ],
+    "nota": "20 viviendas verificadas en memoria justificativa, documento 1243645, página 1. Relicitación agrupada con versión revisada."
+  },
+  "C_7ee97f2b-8630-4fd4-b8a3-52dd81c032f7": {
+    "actuaciones": [
+      "C_igualada_masuca"
+    ]
+  },
+  "C_c91832af-ce48-2176-b717-a86607b47450": {
+    "actuaciones": [
+      "C_igualada_masuca"
+    ]
+  },
+  "C_114d6c05-f05d-4a68-9a40-5460bbc892f0": {
+    "n_viviendas": 20,
+    "actuaciones": [
+      "C_palafolls_20"
+    ],
+    "nota": "20 viviendas verificadas en informe de necesidad 1214067, página 1. Se agrupan las tres licitaciones de la misma promoción."
+  },
+  "C_08472491-8328-4342-8d11-35902100f56f": {
+    "exclusion": "Viviendas en una rectoría existente; no se puede confirmar una promoción nueva comparable."
+  },
+  "C_0c3e024e-0bd2-49fa-b4a2-dca0341f086f": {
+    "n_viviendas": 79,
+    "nota": "Dos edificios de 35 y 44 viviendas, expresados en el título. Se suman."
+  },
+  "C_27741359-8503-4f31-98ab-f07cb352686e": {
+    "n_viviendas": 20,
+    "actuaciones": [
+      "C_palafolls_20"
+    ],
+    "nota": "20 viviendas verificadas en informe de necesidad 1214067, página 1. Se agrupan las tres licitaciones de la misma promoción."
+  },
+  "C_2d508644-cdde-41fe-adfe-309450eb8a47": {
+    "n_viviendas": 18,
+    "actuaciones": [
+      "C_bellver_pla_tomet_18"
+    ],
+    "nota": "18 viviendas en memoria 301729390, página 1, y misma parcela 24 del Pla de Tomet en el pliego de ambas convocatorias. Primera licitación de 2025."
+  },
+  "C_757d77e5-8790-480b-b4b4-22cab766b343": {
+    "actuaciones": [
+      "C_ripollet_placapau15"
+    ]
+  },
+  "C_74d9df62-3aac-47dd-ba84-596733cea74f": {
+    "actuaciones": [
+      "C_masnou_joanxxiii"
+    ]
+  },
+  "C_9c0a5e42-6d99-4589-825c-88345982a4df": {
+    "actuaciones": [
+      "C_prat_vicente_ferrer_8viv"
+    ]
+  },
+  "C_cccd6bc5-680a-4bdc-b31b-2dc7060b4f22": {
+    "actuaciones": [
+      "C_vilafranca_ferran73"
+    ]
+  },
+  "C_183ccb09-6181-4181-a660-6f10b4901c9b_1": {
+    "n_viviendas": 8,
+    "nota": "El título expresa VUIT habitatges: ocho viviendas. Incluye urbanización y edificación; se usa presupuesto total del expediente.",
+    "actuaciones": [
+      "C_santjust_estudisvells_8"
+    ]
+  },
+  "C_183ccb09-6181-4181-a660-6f10b4901c9b_0": {
+    "n_viviendas": 8,
+    "nota": "El título expresa VUIT habitatges: ocho viviendas. Incluye urbanización y edificación; se usa presupuesto total del expediente.",
+    "actuaciones": [
+      "C_santjust_estudisvells_8"
+    ]
+  },
+  "C_3662229c-3f88-4289-aa6d-00ab12e16d5c": {
+    "actuaciones": [
+      "C_ripollet_placapau15"
+    ]
+  },
+  "C_3782a8ef-f8e0-4adb-b8ad-3094d0b4aeff_1": {
+    "n_viviendas": 24,
+    "nota": "Dos edificios de 16 y 8 viviendas, expresados en el título. Presupuesto total del expediente."
+  },
+  "C_3782a8ef-f8e0-4adb-b8ad-3094d0b4aeff_0": {
+    "n_viviendas": 24,
+    "nota": "Dos edificios de 16 y 8 viviendas, expresados en el título. Presupuesto total del expediente."
+  },
+  "C_66f6a9ef-87d7-4924-af3b-f5031b58869a": {
+    "n_viviendas": 20,
+    "actuaciones": [
+      "C_gironella_les_eres"
+    ],
+    "nota": "20 viviendas verificadas en memoria justificativa, documento 1243645, página 1. Relicitación agrupada con versión revisada."
+  },
+  "C_84c723e9-80e4-4b5a-8575-4b62203eaa0e": {
+    "actuaciones": [
+      "C_bolvir_8hpo"
+    ]
+  },
+  "C_95b989e8-1185-482c-a47d-414ce198eada": {
+    "actuaciones": [
+      "C_prat_vicente_ferrer_8viv"
+    ]
+  },
+  "C_a75915cc-2f42-4198-abd3-190cc956b11f": {
+    "actuaciones": [
+      "C_vilafranca_ferran73"
+    ]
+  },
+  "C_db6d4181-9b72-4c4a-8cd5-6a77a0344398": {
+    "actuaciones": [
+      "C_vilafranca_ferran73"
+    ]
+  },
+  "C_e01464d6-8843-9009-b1fd-d25aeccc0b24": {
+    "actuaciones": [
+      "C_barcelona_sagaro83"
+    ]
+  },
+  "C_efecd414-4786-4e66-b634-bf563503732f": {
+    "n_viviendas": 20,
+    "actuaciones": [
+      "C_palafolls_20"
+    ],
+    "nota": "20 viviendas verificadas en informe de necesidad 1214067, página 1. Se agrupan las tres licitaciones de la misma promoción."
+  },
+  "C_348b16dc-0874-4738-a97e-8136ab7876d9": {
+    "actuaciones": [
+      "C_masnou_joanxxiii"
+    ]
+  },
+  "C_4b4bbc94-5270-4fce-84a0-348d2300bcbe": {
+    "actuaciones": [
+      "C_prat_vicente_ferrer_8viv"
+    ]
+  },
+  "C_52d774f4-9261-442a-a592-46ef279c43f3": {
+    "actuaciones": [
+      "C_bolvir_8hpo"
+    ]
+  },
+  "C_7315a599-a95a-4f48-b887-1ed2248d2ae6": {
+    "actuaciones": [
+      "C_barcelona_montserrat83"
+    ]
+  },
+  "C_85b2ec79-6d59-483d-a5e4-ef4be0e4785e": {
+    "actuaciones": [
+      "C_barcelona_sagaro83"
+    ]
+  },
+  "C_b1136326-522e-4df9-85bd-5d89640c4df0": {
+    "n_viviendas": 18,
+    "actuaciones": [
+      "C_bellver_pla_tomet_18"
+    ],
+    "nota": "18 viviendas en memoria 301729390, página 1, y misma parcela 24 del Pla de Tomet en el pliego de ambas convocatorias. Primera licitación de 2025."
+  },
+  "E_30750": {
+    "n_viviendas": 80,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo.",
+    "actuaciones": [
+      "E_zarautz_20_30",
+      "E_azkoitia_floreaga_30"
+    ]
+  },
+  "E_48791": {
+    "actuaciones": [
+      "E_barakaldo_al22_72"
+    ]
+  },
+  "E_83290": {
+    "actuaciones": [
+      "E_barakaldo_al22_72"
+    ]
+  },
+  "E_482899": {
+    "actuaciones": [
+      "E_irun_alarde_10"
+    ]
+  },
+  "E_525117": {
+    "actuaciones": [
+      "E_irun_alarde_10"
+    ]
+  },
+  "E_189755": {
+    "n_viviendas": 30,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo.",
+    "actuaciones": [
+      "E_azkoitia_floreaga_30"
+    ]
+  },
+  "E_265817": {
+    "n_viviendas": 184,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo."
+  },
+  "E_959061": {
+    "n_viviendas": 74,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo."
+  },
+  "E_959075": {
+    "n_viviendas": 108,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo."
+  },
+  "E_1087153": {
+    "n_viviendas": 176,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo.",
+    "actuaciones": [
+      "E_B082",
+      "E_B079"
+    ]
+  },
+  "E_979878": {
+    "n_viviendas": 238,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo.",
+    "actuaciones": [
+      "E_B055",
+      "E_B126"
+    ]
+  },
+  "E_979870": {
+    "n_viviendas": 70,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo.",
+    "actuaciones": [
+      "E_G078",
+      "E_G079"
+    ]
+  },
+  "E_979904": {
+    "n_viviendas": 84,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo.",
+    "actuaciones": [
+      "E_A038",
+      "E_B131"
+    ]
+  },
+  "E_979854": {
+    "actuaciones": [
+      "E_B131"
+    ]
+  },
+  "E_1313699": {
+    "n_viviendas": 77,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo.",
+    "actuaciones": [
+      "E_B080",
+      "E_B129"
+    ]
+  },
+  "E_979852": {
+    "n_viviendas": 102,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo.",
+    "actuaciones": [
+      "E_G072",
+      "E_G075"
+    ]
+  },
+  "E_1170469": {
+    "actuaciones": [
+      "E_A047"
+    ]
+  },
+  "E_1238530": {
+    "n_viviendas": 258,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo.",
+    "actuaciones": [
+      "E_G056",
+      "E_G057",
+      "E_B106"
+    ]
+  },
+  "E_1235523": {
+    "n_viviendas": 98,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo.",
+    "actuaciones": [
+      "E_G081"
+    ]
+  },
+  "E_1370049": {
+    "n_viviendas": 275,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo.",
+    "actuaciones": [
+      "E_A045",
+      "E_B137"
+    ]
+  },
+  "E_1373971": {
+    "actuaciones": [
+      "E_A047"
+    ]
+  },
+  "E_1414431": {
+    "n_viviendas": 512,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo.",
+    "actuaciones": [
+      "E_B134",
+      "E_G082",
+      "E_G083"
+    ]
+  },
+  "E_1428062": {
+    "n_viviendas": 139,
+    "nota": "Suma revisada de las cifras de viviendas de los regímenes o promociones del título; presupuesto del expediente completo.",
+    "actuaciones": [
+      "E_A049",
+      "E_A050"
+    ]
+  },
+  "E_795952": {
+    "actuaciones": [
+      "E_B047"
+    ]
+  },
+  "E_887818": {
+    "actuaciones": [
+      "E_G074"
+    ]
+  },
+  "E_1102357": {
+    "actuaciones": [
+      "E_B132"
+    ]
+  },
+  "E_1394589": {
+    "actuaciones": [
+      "E_B130"
+    ]
+  },
+  "E_1189510": {
+    "actuaciones": [
+      "E_B099"
+    ]
+  },
+  "E_1264626": {
+    "actuaciones": [
+      "E_A037"
+    ]
+  },
+  "E_1293432": {
+    "actuaciones": [
+      "E_A046"
+    ]
+  },
+  "E_1424061": {
+    "actuaciones": [
+      "E_A048"
+    ]
+  },
+  "E_1022380": {
+    "actuaciones": [
+      "E_B133"
+    ]
+  }
+}
